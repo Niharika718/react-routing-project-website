@@ -1,0 +1,19 @@
+#navbar{
+    display: flex;
+    background-color: aqua;
+    padding: 10px 0px;
+    justify-content: space-around;
+    align-items: center;
+}
+#nav_links{
+display: flex;
+gap: 30px;
+}
+#nav_links > span {
+    padding: 5px 20px;
+    outline: none;
+    border-radius: 3px;
+    background-color: yellow;
+    text-decoration: none;   /* removes underline */
+    color: black;            /* link text color */
+}
